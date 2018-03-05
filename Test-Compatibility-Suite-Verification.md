@@ -5,4 +5,4 @@ Verification status as of 3/5/2018:
 
 | Test | Conforms to spec | Actual status on fcrepo4 | Notes |
 | --- |:---:| :---:| :---: |
-| 1.1.1.z Example test spec | NO | passing at https://github.com/fcrepo4/fcrepo4/commit/99ce788e03325c99459c7d3b1af2c1310826fa1b | Response status code incorrect; fcrepo4 should not be passing |
+| 1.1.1.z Example test spec at https://github.com/fcrepo4-labs/Fedora-API-Test-Suite/commit/38c974bb7a03337975f63a978fcf640c43942d62 | NO | passing at | Response status code incorrect; fcrepo4 should not be passing |
