@@ -3,6 +3,6 @@ This page tracks the conformance of the Fedora-API-Test-Suite to the [Fedora API
 ***
 Verification status as of 3/5/2018:
 
-| Test | Conforms to spec | Actual status on fcrepo4 | Notes |
-| --- |:---:| :---:| :---: |
-| 1.1.1.z Example test spec at https://github.com/fcrepo4-labs/Fedora-API-Test-Suite/commit/38c974bb7a03337975f63a978fcf640c43942d62 | NO | passing at | Response status code incorrect; fcrepo4 should not be passing |
+| Test | Version | Conforms | Actual status on fcrepo4 | Notes |
+| --- |:---:| :---:| :---: | :---: |
+| 1.1.1.z Example test spec | 38c974b | NO | passing @ 99ce788 | Response status code incorrect; fcrepo4 should not be passing |
