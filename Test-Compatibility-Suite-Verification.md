@@ -3,6 +3,6 @@ This page tracks the conformance of the Fedora-API-Test-Suite to the [Fedora API
 ***
 Verification status as of 3/5/2018:
 
-| Test | Conforms to spec | Expected status on fcrepo4 | Actual status on fcrepo4 | Notes |
-| --- |:---:| :---:| :---: | :---: |
-| 1.1.1.z Example test spec | NO | failing | passing | Response incorrect; fcrepo4 should not be passing |
+| Test | Conforms to spec | Actual status on fcrepo4 | Notes |
+| --- |:---:| :---:| :---: |
+| 1.1.1.z Example test spec | NO | passing | Response status code incorrect; fcrepo4 should not be passing |
