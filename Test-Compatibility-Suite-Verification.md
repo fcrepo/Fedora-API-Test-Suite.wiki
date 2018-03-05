@@ -5,4 +5,4 @@ Verification status as of 3/5/2018:
 
 | Test | Conforms | Conformance Notes | Expected status on fcrepo4 | Actual status on fcrepo4 |
 | --- |:---:| :---:| :---: | :---: |
-| 1.1.1.z Example test spec | NO | Number should be 1.2.1.z | Passing |
+| 1.1.1.z Example test spec | NO | Number should be 1.2.1.z | failing | passing |
