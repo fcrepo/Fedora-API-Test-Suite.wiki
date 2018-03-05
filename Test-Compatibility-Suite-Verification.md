@@ -5,4 +5,4 @@ Verification status as of 3/5/2018:
 
 | Test | Conforms to spec | Actual status on fcrepo4 | Notes |
 | --- |:---:| :---:| :---: |
-| 1.1.1.z Example test spec | NO | passing | Response status code incorrect; fcrepo4 should not be passing |
+| 1.1.1.z Example test spec | NO | passing at https://github.com/fcrepo4/fcrepo4/commit/99ce788e03325c99459c7d3b1af2c1310826fa1b | Response status code incorrect; fcrepo4 should not be passing |
